@@ -18,8 +18,25 @@ The tkinter.messagebox module provides a template base class as well as a variet
 
 * [tkinter.scrolledtext](https://docs.python.org/3.9/library/tkinter.scrolledtext.html#module-tkinter.scrolledtext)
 
-The tkinter.scrolledtext module provides a class of the same name which implements a basic text widget which has a vertical scroll bar configured to do the “right thing.” Using the ScrolledText class is a lot easier than setting up a text widget and scroll bar directly.
+The tkinter.scrolledtext module provides a class of the same name which implements a basic text widget which has a vertical scroll bar
+configured to do the “right thing.” Using the ScrolledText class is a lot easier than setting up a text widget and scroll bar directly.
 
 # Importing
 
-As you may know, the 
+As you may know, the standard way to import a module or functionis:
+
+* ``` from <module> import <function> ```
+* ``` import <module> ```
+* ``` import <module> as <> ```
+
+So, this is the code to import the necessary modules:
+
+```
+import smtplib, ssl
+import tkinter as tk
+from tkinter.scrolledtext import ScrolledText
+from tkinter.messagebox import showinfo
+```
+
+Here, in the first line, we imported two modules together. This is for users to understand it, and it doesn't change the code's functionality.
+Now that all the necessary modules have been imported, we can start using them! Move over to the next page
